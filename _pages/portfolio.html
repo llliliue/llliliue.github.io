@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Projects"
+permalink: /portfolio/
+author_profile: true
+---
+
+{% include base_path %}
+
+Selected technical and research work. Each entry will grow into a fuller build log with design decisions, results, and media.
+
+
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+
