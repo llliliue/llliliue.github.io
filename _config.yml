@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Yuewei Liu"
 title_separator          : "-"
 name                     : &name "Yuewei Liu"
@@ -23,14 +23,14 @@ repository               : "llliliue/llliliue.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           :
+  avatar           : "profile.png"
   name             : "Yuewei Liu"
   pronouns         : # example: "she/her"  
-  bio              : "Mechanical engineering student and project builder."
+  bio              : "Mathematics and mechanical engineering at MIT"
   location         : "Cambridge, MA"
   employer         : "MIT"
   uri              : # URL
-  email            :
+  email            : "llliliue@mit.edu"
 
   # Academic websites
   academia         : # URL
@@ -164,6 +164,8 @@ include:
   - _pages
   - files
 exclude:
+  - inbox
+  - WORKLOG.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

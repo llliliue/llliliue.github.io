@@ -3,7 +3,14 @@ services:
     image: jekyll-site
     build: .
     volumes: [ .:/usr/src/app ]
-    ports: [ 4000:4000 ]
+    ports:
+      - "127.0.0.1:4000:4000"
+      - "127.0.0.1:35729:35729"
     user: 1000:1000
     environment: [ JEKYLL_ENV=docker ]
-    command: sleep infinity
+    command:
+      - sh
+      - -ec
+      - |
+        cat assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js > assets/js/main.min.js
+        exec bundle exec jekyll serve --host 0.0.0.0 --force_polling --livereload --config _config.yml,_config_docker.yml

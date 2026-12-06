@@ -1,12 +1,19 @@
 ---
-title: "Simultaneous Noninvasive Blood-Pressure Measurement"
-excerpt: "A collaborative medical-device project exploring simultaneous noninvasive arterial and venous blood-pressure measurement. Presented at IEEE EMBC 2026."
-collection: portfolio
+title: "Arterial and venous blood pressure"
+excerpt: "An ultrasound-compatible cuff measures arterial and peripheral venous pressure together."
 permalink: /portfolio/blood-pressure/
+order: 0
+thumbnail: /assets/project-covers/blood-pressure.webp
 ---
 
-This MIT team project developed a method for measuring arterial and venous blood pressure simultaneously and noninvasively.
+*Medical device design · MIT 2.75 and MIT Sandbox*
 
-The work was presented at the 2026 IEEE Engineering in Medicine and Biology Conference (EMBC) by Arthur Hu, Yuewei Liu, Adelene Chan, Roshni Parulekar-Martins, and Avani Ahuja, with collaborators from MIT and Analog Devices.
+Our five-student team built and validated a cuff that applies symmetric pressure while allowing ultrasound imaging. I developed the vein-segmentation pipeline that extracts automatic pressure readings from cross-sectional images.
 
-More technical detail, images, and Yuewei's specific contributions will be added here.
+We presented preliminary results at IEEE EMBC 2026 and received MIT Sandbox funding to continue the capstone project. A full paper is in preparation.
+
+<figure><img loading="lazy" src="{{ '/assets/projects/meddev/setup.png' | relative_url }}" alt="Ultrasound and cuff setup"></figure>
+
+<figure><video controls preload="none" playsinline style="width:100%" aria-label="Device demonstration" src="{{ '/assets/projects/meddev/bp-demo.mp4' | relative_url }}"></video><figcaption>Device demonstration · <a href="{{ '/assets/projects/meddev/bp-demo.mp4' | relative_url }}">Open video</a></figcaption></figure>
+
+[Conference poster (PDF)]({{ '/assets/projects/meddev/embc.pdf' | relative_url }})
